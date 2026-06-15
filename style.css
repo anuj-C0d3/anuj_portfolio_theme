@@ -1,0 +1,25 @@
+/*
+Theme Name: Anuj Portfolio Theme
+Description: I have created custom theme for my portfolio. It layouts my portfolio details. A custom hybrid theme built to practice theme development and Elementor integration. 
+Author: Anuj Vishwakarma
+Text-Domain: anuj-portfolio-theme-dom
+Version: 1.0.0
+*/
+body{
+    padding: 0;
+    margin: 0;
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+}
+.site-footer{
+    position: absolute;
+    bottom: 0;
+    background-color: black;
+    color: white;
+    padding-left: 20px;
+    height: 50px;
+    display: flex;
+    
+    align-items: center;
+    font-size: 12px;
+    width: 100%;
+}
